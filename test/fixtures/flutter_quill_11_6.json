@@ -1,0 +1,170 @@
+[
+ {
+  "insert": "Report"
+ },
+ {
+  "insert": "\n",
+  "attributes": {
+   "header": 1,
+   "align": "center"
+  }
+ },
+ {
+  "insert": "Plain & <simple>\n"
+ },
+ {
+  "insert": "Styled",
+  "attributes": {
+   "bold": true,
+   "italic": true,
+   "color": "#80FF0000",
+   "background": "#FFFFFF00",
+   "size": "18"
+  }
+ },
+ {
+  "insert": "\n"
+ },
+ {
+  "insert": "small",
+  "attributes": {
+   "small": true
+  }
+ },
+ {
+  "insert": "\n"
+ },
+ {
+  "insert": "site",
+  "attributes": {
+   "link": "https://dart.dev"
+  }
+ },
+ {
+  "insert": "\none"
+ },
+ {
+  "insert": "\n",
+  "attributes": {
+   "list": "ordered"
+  }
+ },
+ {
+  "insert": "nested"
+ },
+ {
+  "insert": "\n",
+  "attributes": {
+   "list": "bullet",
+   "indent": 1
+  }
+ },
+ {
+  "insert": "two"
+ },
+ {
+  "insert": "\n",
+  "attributes": {
+   "list": "ordered"
+  }
+ },
+ {
+  "insert": "done"
+ },
+ {
+  "insert": "\n",
+  "attributes": {
+   "list": "checked"
+  }
+ },
+ {
+  "insert": "todo"
+ },
+ {
+  "insert": "\n",
+  "attributes": {
+   "list": "unchecked"
+  }
+ },
+ {
+  "insert": "quoted"
+ },
+ {
+  "insert": "\n",
+  "attributes": {
+   "blockquote": true
+  }
+ },
+ {
+  "insert": "void main() {"
+ },
+ {
+  "insert": "\n",
+  "attributes": {
+   "code-block": true
+  }
+ },
+ {
+  "insert": "}"
+ },
+ {
+  "insert": "\n",
+  "attributes": {
+   "code-block": true
+  }
+ },
+ {
+  "insert": "spaced"
+ },
+ {
+  "insert": "\n",
+  "attributes": {
+   "line-height": 1.5
+  }
+ },
+ {
+  "insert": "rtl"
+ },
+ {
+  "insert": "\n",
+  "attributes": {
+   "direction": "rtl",
+   "align": "right"
+  }
+ },
+ {
+  "insert": {
+   "image": "https://e.com/a.png"
+  },
+  "attributes": {
+   "style": "width: 100; height: 50; margin: 0; alignment: center"
+  }
+ },
+ {
+  "insert": "\n"
+ },
+ {
+  "insert": {
+   "video": "https://youtu.be/abc"
+  }
+ },
+ {
+  "insert": "\n\n"
+ },
+ {
+  "insert": {
+   "formula": "x^2"
+  }
+ },
+ {
+  "insert": "\n"
+ },
+ {
+  "insert": {
+   "custom": "{\"mention\":\"ann\"}"
+  }
+ },
+ {
+  "insert": "\n\n"
+ }
+]
